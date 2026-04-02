@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>weather App</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="images/favicon.jpg">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <div class="main_container">
+        <h2>Weather APP</h2>
+        <div class="input_area">
+            <input type="text" id="city_name" placeholder="Type your city here ...">
+            <button type="button" id="search_button">Search</button>
+        </div>
+        <div id="display_weather" class="hidden" >
+            <h1 id="city_display"></h1>
+            <div class="weather_box">
+            <p id="temp_data"></p>
+            <p id="humidity_data"></p>
+            <p id="wind_data"></p>
+            </div>
+        </div>
+        <p id="error_msg"></p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

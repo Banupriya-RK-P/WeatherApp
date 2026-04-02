@@ -1,0 +1,166 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* BODY */
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: 0.6s ease;
+  color: white;
+  background-image: url(images/backgroundimage.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+/* 🌤️ Dynamic Backgrounds */
+body.clear {
+  background: linear-gradient(120deg, #2193b0, #6dd5ed);
+}
+
+body.clouds {
+  background: linear-gradient(120deg, #757f9a, #d7dde8);
+}
+
+body.rain {
+  background: linear-gradient(120deg, #314755, #26a0da);
+}
+
+body.thunderstorm {
+  background: linear-gradient(120deg, #141e30, #243b55);
+}
+
+body.snow {
+  background: linear-gradient(120deg, #e6dada, #274046);
+}
+
+/* MAIN CARD */
+.main_container {
+  width: 90%;
+  max-width: 380px;
+  padding: 30px 25px;
+  border-radius: 25px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(15px);
+  box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+  text-align: center;
+  animation: fadeIn 0.6s ease;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* TITLE */
+.main_container h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+}
+
+/* INPUT AREA */
+.input_area {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.input_area input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+}
+
+.input_area button {
+  padding: 12px 15px;
+  border-radius: 12px;
+  border: none;
+  background: linear-gradient(45deg, #ff9966, #ff5e62);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.input_area button:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+/* WEATHER CARD */
+#display_weather {
+  margin-top: 15px;
+}
+
+#display_weather h1 {
+  font-size: 26px;
+  margin-bottom: 10px;
+   color:whitesmoke;
+  font-weight: bolder;
+}
+
+.weather_box {
+  margin-top: 15px;
+  padding: 15px;
+  border-radius: 15px;
+  background: rgba(255,255,255,0.5);
+}
+
+/* DATA TEXT */
+.weather_box p {
+  font-size: 16px;
+  margin: 8px 0;
+  color:#2193b0;
+  font-weight: bolder;
+}
+
+/* ICON STYLE */
+.weather_icon {
+  font-size: 50px;
+  margin: 10px 0;
+}
+
+/* ERROR */
+#error_msg {
+  margin-top: 10px;
+  color: #ffb3b3;
+  font-size: 14px;
+}
+
+/* HIDDEN */
+.hidden {
+  display: none;
+}
+
+/* MOBILE */
+@media (max-width: 500px) {
+  .main_container {
+    padding: 25px 15px;
+  }
+
+  .input_area {
+    flex-direction: column;
+  }
+
+  .input_area button {
+    width: 100%;
+  }
+}
